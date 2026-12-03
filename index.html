@@ -52,8 +52,8 @@
 
   <h2>A dónde van los datos</h2>
   <ul>
-    <li>Solo a la centralita de tu empresa. Todas las conexiones van cifradas (HTTPS y WSS) y el audio de las llamadas también (DTLS-SRTP), de tu móvil a la centralita.</li>
-    <li>Fuera del local, la conexión puede pasar por proveedores de red que contrata quien gestiona la centralita (por ejemplo, Cloudflare). El audio sigue cifrado al pasar por ellos.</li>
+    <li>Solo a la centralita de tu empresa, siempre por conexiones cifradas (HTTPS y WSS). El audio de las llamadas va además cifrado de tu móvil a la centralita (DTLS-SRTP).</li>
+    <li>Fuera del local, la conexión pasa por proveedores de red que contrata quien gestiona la centralita (por ejemplo, Cloudflare). Para entregarla, esos proveedores descifran y vuelven a cifrar la conexión, así que pueden ver los datos que pasan por ella, como los números que marcas. El audio de las llamadas sigue cifrado aparte.</li>
     <li>Google Play puede recoger datos técnicos de fallos y rendimiento de la app según su propia política de privacidad.</li>
   </ul>
 
@@ -101,8 +101,8 @@
 
   <h2>Where the data goes</h2>
   <ul>
-    <li>Only to your company's PBX. All connections are encrypted (HTTPS and WSS), and so is call audio (DTLS-SRTP), from your phone to the PBX.</li>
-    <li>Outside the office, the connection may go through network providers hired by whoever runs the PBX (for example, Cloudflare). Call audio stays encrypted through them.</li>
+    <li>Only to your company's PBX, always over encrypted connections (HTTPS and WSS). Call audio is also encrypted from your phone to the PBX (DTLS-SRTP).</li>
+    <li>Outside the office, the connection goes through network providers hired by whoever runs the PBX (for example, Cloudflare). To deliver it, these providers decrypt and re-encrypt the connection, so they can see the data that passes through it, such as the numbers you dial. Call audio stays separately encrypted.</li>
     <li>Google Play may collect technical crash and performance data under its own privacy policy.</li>
   </ul>
 
